@@ -1,0 +1,36 @@
+body{
+margin: 20px;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-size: small;
+
+}
+.card{
+border:1px, solid, rgb(8, 8, 235);
+padding: 20px;
+display: flex; 
+width: 400px;
+margin-left:auto;
+margin-right:auto;
+
+justify-content: space-between;
+text-align: center;
+
+background:rgb(134, 134, 196);
+
+border-bottom: 10px rgb(12, 15, 3) ;
+
+
+
+
+}
+.image{
+
+    width: 150px;
+    border: 2px solid black;
+    border-radius: 40px;
+}
+
+
+.block2{
+
+}
